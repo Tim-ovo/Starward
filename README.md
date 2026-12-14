@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://ember-run-tim.jackson0657.chatgpt.site">▶　立即开跑</a></strong>　 · 　
+  <strong><a href="https://tim-ovo.github.io/Starward/">▶　立即开跑</a></strong>　 · 　
   <a href="https://github.com/Tim-ovo/Starward/raw/HEAD/Starward-1.95.1.zip">下载 1.95.1（18.7 MB）</a>　 · 　
   <a href="#version">版本说明</a>
 </p>
